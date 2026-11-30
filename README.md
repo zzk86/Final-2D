@@ -9,11 +9,11 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-At first the cat kept getting stuck on the floor and could not jump high enough to reach the platforms.Then this problem is fixed.
-
+https://hia-raym.itch.io/final-milestone1
+All good.Work as well as the example.Time too long.
 #### Report 2
-TODO.
-
+https://donghul8-code.itch.io/final-3d-milestone1
+Good,may be need a little improvement about the map,a little crowded.
 ### Milestone 2
 #### Report 1
 TODO.
